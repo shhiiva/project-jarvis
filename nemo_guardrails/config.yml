@@ -1,0 +1,17 @@
+models:
+  - type: main
+    engine: ollama
+    model: phi3
+    parameters:
+      base_url: "http://localhost:11434/v1"
+      temperature: 0.0
+
+rails:
+  input:
+    flows:
+      - self check input
+  output:
+    flows:
+      - self check output
+
+streaming: False

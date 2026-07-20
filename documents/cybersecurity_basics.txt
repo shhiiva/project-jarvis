@@ -1,0 +1,18 @@
+Cybersecurity protects systems, networks, applications, and data from unauthorized access.
+
+Common cybersecurity domains include:
+
+Network Security:
+Protecting communication networks from attacks.
+
+Cloud Security:
+Protecting cloud infrastructure, services, and data.
+
+Identity Management:
+Managing user authentication and authorization.
+
+Incident Response:
+Detecting, analyzing, and recovering from security incidents.
+
+Vulnerability Management:
+Finding and fixing security weaknesses.

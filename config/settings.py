@@ -1,0 +1,7 @@
+OLLAMA_MODEL = "phi3"
+
+OLLAMA_HOST = "http://localhost:11434"
+
+TEMPERATURE = 0.3
+
+MAX_TOKENS = 512

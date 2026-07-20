@@ -1,0 +1,4 @@
+# Intentionally minimal. Semantic checks are handled by
+# self_check_input / self_check_output via prompts.yml.
+# No Colang canonical-form dialog flow — that pipeline requires
+# multi-step intent classification that Phi-3 can't reliably follow.

@@ -1,0 +1,8 @@
+{
+  "ollama": {
+    "OllamaGenerator": {
+      "timeout": 180,
+      "max_tokens": 150
+    }
+  }
+}
